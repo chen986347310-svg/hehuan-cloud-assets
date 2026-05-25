@@ -1,0 +1,245 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+@import url("https://fontsapi.zeoseven.com/256/main/result.css");
+@import url("https://fontsapi.zeoseven.com/3/main/result.css");
+
+/* ======
+   日/夜主题
+   ======
+*/
+
+/* ======
+   阴阳双生主题
+   ======*/
+
+[data-theme="chenxiang"] {
+  --hh-bg-main: #120a0a;
+  --hh-bg-surface: rgba(26,15,15,0.85);
+  --hh-bg-elevated: rgba(30,18,18,0.95);
+  --hh-bg-glow: rgba(156,44,49,0.04);
+  --hh-bg-card: rgba(156,44,49,0.03);
+  --hh-bg-hover: rgba(156,44,49,0.08);
+  --hh-glow-color: rgba(156,44,49,0.35);
+  --hh-glow-radius: 25px;
+  --hh-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --hh-divider: #bfa17a;
+  --hh-divider-alpha: rgba(191,161,122,0.25);
+  --hh-border: rgba(191,161,122,0.15);
+  --hh-border-accent: rgba(156,44,49,0.3);
+  --hh-accent: #9c2c31;
+  --hh-accent-glow: rgba(156,44,49,0.12);
+  --hh-accent-glow-strong: rgba(156,44,49,0.25);
+  --hh-text-primary: #d9b48f;
+  --hh-text-secondary: rgba(191,161,122,0.6);
+  --hh-text-muted: rgba(191,161,122,0.3);
+  --hh-text-value: #d9b48f;
+  --hh-gold: #d9b48f;
+  --hh-gold-alpha: rgba(217,180,143,0.15);
+  --hh-gold-glow: rgba(217,180,143,0.1);
+  --hh-bar-fill: linear-gradient(90deg,#6b3a3a,#9c2c31);
+  --hh-progress-fill: linear-gradient(90deg,#5a3020,#9c2c31);
+  --hh-texture-filter: sepia(0.15) hue-rotate(-10deg);
+  --theme-bg-primary: #120a0a;
+  --theme-bg-secondary: #1a0f0f;
+  --theme-bg-surface: rgba(26,15,15,0.85);
+  --theme-text-primary: #d9b48f;
+  --theme-text-secondary: rgba(191,161,122,0.6);
+  --theme-text-muted: rgba(191,161,122,0.3);
+  --theme-border: rgba(191,161,122,0.15);
+  --theme-border-subtle: rgba(191,161,122,0.08);
+  --theme-accent: #9c2c31;
+  --theme-accent-glow: rgba(156,44,49,0.12);
+  --theme-gold: #d9b48f;
+  --theme-bar-fill: linear-gradient(90deg,#6b3a3a,#9c2c31);
+  --theme-progress-fill: linear-gradient(90deg,#5a3020,#9c2c31);
+  --theme-card-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  --p2-skin: #fffdf9;
+  --p2-skin-rgb: 255, 253, 249;
+  --p2-incense: #5a423a;
+  --p2-incense-rgb: 90, 66, 58;
+  --p2-blood: #c84b5b;
+  --p2-blood-rgb: 200, 75, 91;
+  --p2-gold: #a38353;
+  --p2-gold-rgb: 163, 131, 83;
+  --p2-mist: rgba(234, 168, 155, 0.2);
+  --p2-mist-rgb: 234, 168, 155;
+  --p2-skin-shadow: #eaded1;
+  --p2-ash: #8d7c70;
+  --p2-purple: #3d273c;
+}
+
+[data-theme="taohua"] {
+  --hh-bg-main: #080c0a;
+  --hh-bg-surface: rgba(12,18,14,0.85);
+  --hh-bg-elevated: rgba(16,22,18,0.95);
+  --hh-bg-glow: rgba(224,179,177,0.03);
+  --hh-bg-card: rgba(224,179,177,0.02);
+  --hh-bg-hover: rgba(224,179,177,0.06);
+  --hh-glow-color: rgba(224,179,177,0.21);
+  --hh-glow-radius: 15px;
+  --hh-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --hh-divider: #b8c2c6;
+  --hh-divider-alpha: rgba(184,194,198,0.2);
+  --hh-border: rgba(184,194,198,0.12);
+  --hh-border-accent: rgba(224,179,177,0.25);
+  --hh-accent: #e0b3b1;
+  --hh-accent-glow: rgba(224,179,177,0.1);
+  --hh-accent-glow-strong: rgba(224,179,177,0.2);
+  --hh-text-primary: #b8c2c6;
+  --hh-text-secondary: rgba(184,194,198,0.55);
+  --hh-text-muted: rgba(184,194,198,0.25);
+  --hh-text-value: #b8c2c6;
+  --hh-gold: #b8c2c6;
+  --hh-gold-alpha: rgba(184,194,198,0.12);
+  --hh-gold-glow: rgba(184,194,198,0.08);
+  --hh-bar-fill: linear-gradient(90deg,#3a4a4a,#b8c2c6);
+  --hh-progress-fill: linear-gradient(90deg,#2a3a3a,#b8c2c6);
+  --hh-texture-filter: none;
+  --theme-bg-primary: #080c0a;
+  --theme-bg-secondary: #0c100e;
+  --theme-bg-surface: rgba(12,18,14,0.85);
+  --theme-text-primary: #b8c2c6;
+  --theme-text-secondary: rgba(184,194,198,0.55);
+  --theme-text-muted: rgba(184,194,198,0.25);
+  --theme-border: rgba(184,194,198,0.12);
+  --theme-border-subtle: rgba(184,194,198,0.06);
+  --theme-accent: #e0b3b1;
+  --theme-accent-glow: rgba(224,179,177,0.1);
+  --theme-gold: #b8c2c6;
+  --theme-bar-fill: linear-gradient(90deg,#3a4a4a,#b8c2c6);
+  --theme-progress-fill: linear-gradient(90deg,#2a3a3a,#b8c2c6);
+  --theme-card-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  --p2-skin: #fff7f4;
+  --p2-skin-rgb: 255, 247, 244;
+  --p2-incense: #6c3d43;
+  --p2-incense-rgb: 108, 61, 67;
+  --p2-blood: #d64e68;
+  --p2-blood-rgb: 214, 78, 104;
+  --p2-gold: #b58b68;
+  --p2-gold-rgb: 181, 139, 104;
+  --p2-mist: rgba(214, 78, 104, 0.18);
+  --p2-mist-rgb: 214, 78, 104;
+  --p2-skin-shadow: #f1dfd9;
+  --p2-ash: #9a8078;
+  --p2-purple: #5c3349;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap");
+
+/* 全局字间距 */
+
+.strip-name, .stage-title, .stage-desc, .transform-title,
+.item-label, .balance-label, .stat-label, .label-text,
+.gold-label, .header-text, .npc-name, .npc-status,
+.item-name, .item-text, .equip-item, .modal-desc,
+.modal-effect { letter-spacing: 4px; }
+
+/* 数字字体 */
+
+.stat-value, .balance-value, .favor-value, .expand-value,
+.yinjue-value, .blossom-value, .badge-value, .price-num
+{ font-family: "Cinzel", Georgia, serif; }
+
+/* 去框化 */
+.corner-ornament, .scroll-header { display: none !important; }
+
+/* 主题切换过渡 */
+.theme-transitioning, .theme-transitioning * {
+  transition: background-color 0.5s cubic-bezier(0.4,0,0.2,1),
+    color 0.5s cubic-bezier(0.4,0,0.2,1),
+    border-color 0.5s cubic-bezier(0.4,0,0.2,1),
+    box-shadow 0.5s cubic-bezier(0.4,0,0.2,1) !important;
+}
+
+/* Theme switch transition - smooth 0.35s cross-fade */
+.theme-transitioning,
+.theme-transitioning * {
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease !important;
+}
+
+
+/* ======================
+   响应式适配 (美学方案阶段四)
+   ====================== */
+
+/* 小视口宽 (< 400px) */
+@media (max-width: 400px) {
+  .system-bar {
+    padding: 6px 10px;
+    gap: 8px;
+  }
+  .taiji-icon {
+    min-width: 26px;
+    min-height: 26px;
+  }
+  .taiji-svg {
+    width: 20px;
+    height: 20px;
+  }
+  .stat-badge {
+    padding: 3px 6px 2px;
+    min-width: 32px;
+  }
+  .badge-value {
+    font-size: 13px;
+  }
+  .badge-label {
+    font-size: 8px;
+  }
+  .theme-toggle {
+    width: 28px;
+    height: 28px;
+  }
+  .theme-icon {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+/* 大视口宽 (> 600px) */
+@media (min-width: 600px) {
+  .system-bar {
+    padding: 10px 20px;
+  }
+  .taiji-icon {
+    min-width: 36px;
+    min-height: 36px;
+  }
+  .taiji-svg {
+    width: 28px;
+    height: 28px;
+  }
+  .badge-value {
+    font-size: 18px;
+  }
+}
+
+/* ======================
+   v3.0 因果联动 :has() 选择器
+   ====================== */
+
+.scroll-frame:has(.npc-strip:hover) .system-bar .bar-stats {
+  filter: hue-rotate(15deg);
+  transition: filter 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-frame:has(.npc-strip[data-npc="baiji"]:hover) .bar-stats {
+  filter: hue-rotate(10deg) saturate(1.2);
+}
+.scroll-frame:has(.npc-strip[data-npc="suyun"]:hover) .bar-stats {
+  filter: hue-rotate(-10deg) saturate(1.1);
+}
+.scroll-frame:has(.npc-strip[data-npc="jilan"]:hover) .bar-stats {
+  filter: hue-rotate(20deg) saturate(1.15);
+}
+.scroll-frame:has(.npc-strip[data-npc="shenyueqiu"]:hover) .bar-stats {
+  filter: hue-rotate(-5deg) saturate(1.25);
+}
+.scroll-frame:has(.npc-strip[data-npc="liuyuyi"]:hover) .bar-stats {
+  filter: hue-rotate(3deg) saturate(0.9);
+}
